@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Baganna by Kumar Jayaranga: a lime arrow dropping into a tray, on dark glass. -->
+  <defs>
+    <linearGradient id="bg" x1="80" y1="36" x2="432" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a3226"/>
+      <stop offset="0.5" stop-color="#12160f"/>
+      <stop offset="1" stop-color="#06080a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="256" cy="318" r="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a7d707" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#a7d707" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sheen" cx="176" cy="30" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="0.56" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="96" y1="36" x2="416" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.38" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="0.7" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#a7d707" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="256" y1="104" x2="256" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e2ff6e"/>
+      <stop offset="0.5" stop-color="#a7d707"/>
+      <stop offset="1" stop-color="#7ea300"/>
+    </linearGradient>
+    <linearGradient id="wet" x1="230" y1="112" x2="230" y2="262" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lift" x="100" y="70" width="312" height="380" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#a7d707" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect x="36" y="36" width="440" height="440" rx="112" fill="url(#bg)"/>
+  <rect x="36" y="36" width="440" height="440" rx="112" fill="url(#glow)"/>
+  <rect x="36" y="36" width="440" height="440" rx="112" fill="url(#sheen)"/>
+  <rect x="38" y="38" width="436" height="436" rx="110" stroke="url(#rim)" stroke-width="4"/>
+
+  <g filter="url(#lift)">
+    <!-- arrow -->
+    <path d="M 228,128 C 228,116 237.6,106 250,106 L 262,106 C 274.4,106 284,116 284,128 L 284,246 L 322,246 C 336,246 342.6,262.4 332.6,272 L 266.8,336 C 260.8,341.8 251.2,341.8 245.2,336 L 179.4,272 C 169.4,262.4 176,246 190,246 L 228,246 Z" fill="url(#lime)"/>
+    <!-- tray -->
+    <path d="M 160,372 C 160,394 184,408 256,408 C 328,408 352,394 352,372" stroke="url(#lime)" stroke-width="36" stroke-linecap="round"/>
+  </g>
+  <!-- the wet highlight on the arrow's stem -->
+  <path d="M 240,126 C 240,120 244.6,116 250,116 L 256,116 L 256,250 L 240,250 Z" fill="url(#wet)"/>
+</svg>

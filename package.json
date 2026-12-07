@@ -1,0 +1,77 @@
+{
+  "name": "baganna",
+  "productName": "Baganna",
+  "version": "1.0.0",
+  "description": "Baganna by Kumar Jayaranga: paste a link, pick a quality, download. A small local video downloader for Windows with a Liquid Glass interface, built on yt-dlp.",
+  "main": "main.js",
+  "author": "Kumar Jayaranga (https://kumarjayaranga.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/kumarjayaranga/baganna",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kumarjayaranga/baganna.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kumarjayaranga/baganna/issues"
+  },
+  "keywords": [
+    "video-downloader",
+    "yt-dlp",
+    "electron",
+    "windows",
+    "liquid-glass",
+    "mp3"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "electron .",
+    "web": "node server.js --open",
+    "check": "node --check server.js && node --check main.js && node --check public/app.js",
+    "test": "node --test test/server.test.js",
+    "icons": "electron scripts/make-icons.js",
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.kumarjayaranga.baganna",
+    "productName": "Baganna",
+    "copyright": "Copyright © 2026 Kumar Jayaranga",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "server.js",
+      "public/**/*",
+      "LICENSE"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Baganna-Setup-${version}.${ext}",
+      "shortcutName": "Baganna",
+      "uninstallDisplayName": "Baganna",
+      "include": "build/installer.nsh"
+    },
+    "electronLanguages": [
+      "en-US"
+    ]
+  }
+}
